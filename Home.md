@@ -26,7 +26,7 @@ switch$ ip link set dev sw1p1 master br0
 switch$ ip link set dev sw1p2 master br0
 switch$ ip link set dev br0 up
 
-hostA$ iperf –s –i1
+hostA$ iperf -s -i1
 hostB$ iperf -c hostA -i1 -P 8
 ------------------------------------------------------------
 Client connecting to 192.168.1.1, TCP port 5001
@@ -70,12 +70,12 @@ and benefit from the underlying hardware.
 | [4.14](4.14-Release-notes) | IPv6 unicast router, match on IP TTL and TOS, tc-multichain offload, GRE tunnels                                           |
 | [4.15](4.15-Release-notes) | IPv4 multicast router, IPv4 non-equal-cost multi-path, multi-path hash policy, RED queueing discipline                     |
 | [4.16](4.16-Release-notes) | IPv6 non-equal-cost multi-path, PRIO scheduler, flow based mirroring                                                       |
-| [4.17](4.17-Release-notes) | RED as a child of PRIO, IPv6 multicast router, ERSPAN, Physical ports in VLAN-unaware bridges support                      |
+| [4.17](4.17-Release-notes) | RED as a child of PRIO, IPv6 multicast router, ERSPAN, Physical ports in VLAN-unaware bridges                              |
 | [4.18](4.18-Release-notes) | RSPAN, ERSPAN mirroring with bridge, VLAN or LAG in underlay                                                               |
-| [4.19](4.19-Release-notes) | Virtual Router Redundancy Protocol (VRRP), TC chain templates, Initial Spectrum-2 support, QoS Trust-DSCP and DSCP rewrite |
-| [4.20](4.20-Release-notes) | QoS MC-awareness, VXLAN support with VLAN-unaware bridges                                                                  |
-| 5.0                        | One-armed router support, VXLAN support with VLAN-aware bridges, Spectrum-2 IPv4/IPv6 multicast router support             |
-| 5.1                        | Spectrum-2 GRE and VXLAN support                                                                                           |
+| [4.19](4.19-Release-notes) | Virtual Router Redundancy Protocol (VRRP), TC chain templates, Initial Spectrum-2 , QoS Trust-DSCP and DSCP rewrite        |
+| [4.20](4.20-Release-notes) | QoS MC-awareness, VXLAN with VLAN-unaware bridges                                                                          |
+| [5.0](5.0-Release-notes)   | One-armed router support, VXLAN with VLAN-aware bridges, VXLAN routing, Ad-hock Firmware upgrade, Spectrum-2 IPv4/IPv6 Multicast router |
+| 5.1                        | Spectrum-2 GRE, VXLAN and QoS, Expose discard counters via ethtool                                                         | 
 
 Reporting Issues
 ----------------
